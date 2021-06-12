@@ -1,1 +1,3 @@
-Welcome to the botbase wiki!
+# Botbase: a tool for autotrading on CoinBase.
+
+
